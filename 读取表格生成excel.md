@@ -1,4 +1,4 @@
-    
+```   
 public static void parseAllTables(File file) throws Exception {
         File excelFile = new File(file.getAbsolutePath() + ".xls");
         try (InputStream is = new FileInputStream(file);FileOutputStream fileOut = new FileOutputStream(excelFile)) {
@@ -55,3 +55,4 @@ public static void parseAllTables(File file) throws Exception {
         }
         return workbook;
     }
+```
